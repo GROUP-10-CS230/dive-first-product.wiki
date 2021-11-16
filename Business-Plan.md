@@ -5,10 +5,10 @@
 DIVE - Dictative Intelligent Voice Expression
 
 ###### The runner up names
-Audia - AI understood digital intelligent audio
-DIVA - Dictative Intelligent Voice Acknowledgement
-VILA - Vocalized Intelligent Learning Assistant
-Hapi - Human adaptive personal intelligence
+- Audia - AI understood digital intelligent audio
+- DIVA - Dictative Intelligent Voice Acknowledgement
+- VILA - Vocalized Intelligent Learning Assistant
+- Hapi - Human adaptive personal intelligence
 
 ## Long-Term Vision Statement
 
@@ -18,26 +18,26 @@ The motivation to improve today’s voice assistants stemmed from the unmet need
 
 ## External Opportunities
 
-
 #### Venture Capital Funding 
-
-#### Google Assistant Funding
-#### ACT Venture Partners
-#### Andreessen Horowitz 
+- Google Assistant Funding
+- ACT Venture Partners
+- Andreessen Horowitz 
 
 #### Accelerator Funding
-Y Combinator
+- Y Combinator
 
-#### Celebrity Endorsement
-Lady Gaga
-Morgan Freeman
-Harrison Ford
-Chris Tucker
-James Earl Jones
-Christian Ronaldo
-Robert Downy Jr
-Michelle Obama 
-Rebel Wilson 
+#### Celebrity Endorsements
+- Lady Gaga
+- Morgan Freeman
+- Rebel Wilson 
+- James Earl Jones
+- Christiano Ronaldo
+- Either Venus or Serena Williams
+- Robert Downy Jr
+- Michelle Obama 
+- Chris Tucker
+- Harrison Ford
+
 
 ## Team
 
@@ -64,10 +64,10 @@ I have enjoyed both the academic and extracurricular activities. I feel that I p
 
 ## Strategy 3-5 years
 
-
+Our strategy needs to be added here.
 
 ## Slogan
 
-DIVE into the expressive voice system!
+__*DIVE into the expressive voice system!*__
 
 
