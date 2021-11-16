@@ -2,16 +2,35 @@
 
 ## Core Items
 
-### Item 1
+“We want to be known as a revolutionary expressive virtual assistant.”
 
-### Item 2
+
+- Company decision-making involves more factors than just profit. 
+Negative effects on the people we serve: our employees, our customers, and our community are taken into account by all members of our team for large decisions and small ones made at all levels within our organization.
+- Work-life balance
+Work and off-work/remote work Integration or healthy separation?
+
+
+-Respecting individualism
+Individuals deserve to live in an environment where they are treated with dignity and respect. We listen and act consistently regardless of the audience. Accepting responsibility and sharing praises can bring the full potential to each of us, in turn, presents directly to our business success. 
+- Diverse community
+We take pride in having employees coming from different backgrounds, which allows us to have different point-of-views when coming up with new ideas.
+- Healthy work environment
+We encourage breaks and minute-long exercises and we utilize ergonomic tools and office supplies not only to prevent long-term health issues but also to promote physical and mental stability. This leads to a boost in productivity and efficiency.
+- Compliance with regulations
+In compliance with regulations applicable to all directors, officers, and employees of DIVE. We ensure that we conform to applicable laws, and empower our employees to do the right thing. Our business depends on the integrity of the work done by our employees. It is easy to say what we do, but we prove this through our products.
+
 
 
 ## Board of Directors
 
 #### John Hanke
+John Hanke is currently the Chief Executive Officer for Niantic, Inc. He is also the creator of the Augmented Reality game Pokemon Go. Hanke co-founded the geospatial data visualization firm Keyhole in 2001 and served as its CEO until the company was acquired by Google in 2004. Hanke then served as vice president of product management for Google's Geo division which allowed him to oversee the integration of Keyhole’s technology into Google Maps and Google Earth in 2005. In 2010, Hanke was given resources to staff an Augmented Reality gaming division. This department launched the AR game Ingress in 2013. In 2015, Hanke led the Niantic split from Google. He then followed up with a release of the global hit game Pokemon Go in 2016 with funding from Google, Nintendo, and Pokemon. Recently he has been covered in the news regarding his augmented-reality vision for a metaverse of the future. His vision of a metaverse is of interest to us because it would need interfaces between humans and the AR-metaverse. Voice assistive technologies could serve as a useful middleware in the AR metaverse. We see this is a good fit for our company based on cohesiveness of long-term visions and the wealth of knowledge that Mr Hanke could bring to a startup engaging in a novel approach to established practices.
+
 
 #### Christine Tsai
+Christine is the CEO and Founding Partner of 500 Startups. Since the firm’s inception in 2010, she grew 500 Startups to over $600M committed capital, 2,400+ portfolio investments, 140+ team members, 26 accelerator batches, and a vibrant community of founders spanning 77 countries around the world. Christine has spent her entire professional career building and investing in Silicon Valley. 500 startups has a track record of investing in assistive technologies like User1st's website accessibility product and artificial intelligence used to communicate with humans in KiiraHealth's virtual scheduling for medical appointments. 
+
 
 #### Craig Federighi
 
