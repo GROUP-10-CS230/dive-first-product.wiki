@@ -2,7 +2,7 @@
 
 ## Core Values
 
-Our company hold five core values that direct our actions f
+Our company holds five core values that direct our actions in everyday interactions and must work hand-in-hand with our long-term vision for the company.
 
 1) Transparency
 2) Resourceful
