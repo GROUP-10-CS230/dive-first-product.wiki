@@ -1,8 +1,8 @@
 # Business Plan
 
-## Company name of fictitious company
+## Company name of fictitious company - DIVE
 
-DIVE - Dictative Intelligent Voice Expression
+### __DIVE - Dictative Intelligent Voice Expression__
 
 ###### The runner up names
 - Audia - AI understood digital intelligent audio
