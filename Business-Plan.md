@@ -63,8 +63,8 @@ I had initially taught myself, using books and other available sources, how to p
 I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue maths on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
 
 ## Strategy 3-5 years
-
-Our strategy needs to be added here.
+Using the data from https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/,
+we want to create a voice assistance that can understand the user and provides a quick and accurate responses.
 
 ## Slogan
 
