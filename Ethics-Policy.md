@@ -7,15 +7,15 @@
 
 - Company decision-making involves more factors than just profit. 
 Negative effects on the people we serve: our employees, our customers, and our community are taken into account by all members of our team for large decisions and small ones made at all levels within our organization.
-- Work-life balance
+- Work-life balance. 
 Work and off-work/remote work Integration or healthy separation?
--Respecting individualism
+-Respecting individualism. 
 Individuals deserve to live in an environment where they are treated with dignity and respect. We listen and act consistently regardless of the audience. Accepting responsibility and sharing praises can bring the full potential to each of us, in turn, presents directly to our business success. 
-- Diverse community
+- Diverse community. 
 We take pride in having employees coming from different backgrounds, which allows us to have different point-of-views when coming up with new ideas.
-- Healthy work environment
+- Healthy work environment. 
 We encourage breaks and minute-long exercises and we utilize ergonomic tools and office supplies not only to prevent long-term health issues but also to promote physical and mental stability. This leads to a boost in productivity and efficiency.
-- Compliance with regulations
+- Compliance with regulations. 
 In compliance with regulations applicable to all directors, officers, and employees of DIVE. We ensure that we conform to applicable laws, and empower our employees to do the right thing. Our business depends on the integrity of the work done by our employees. It is easy to say what we do, but we prove this through our products.
 
 
