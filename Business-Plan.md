@@ -24,6 +24,8 @@ The motivation to improve today’s voice assistants stemmed from the unmet need
 - Andreessen Horowitz 
 
 #### Accelerator Funding
+- Amazon Alexa Next Stage Accelerator
+- Google Voice AI Accelerator
 - Y Combinator
 
 #### Celebrity Endorsements
