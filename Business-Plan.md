@@ -66,7 +66,7 @@ I have enjoyed both the academic and extracurricular activities. I feel that I p
 
 ## Strategy 3-5 years
 Using the data from https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/,
-we want to create a voice assistance that can understand the user and provides a quick and accurate responses.
+we want to create a voice assistance that can understand the user and provides quick and accurate responses.
 #### Key milestones/checkpoints
 - Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not what would compel them to use it.(User Feedback)
 - Using our user feedback we will create a prototype to test how much our voice assistant understands a question.
