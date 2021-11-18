@@ -70,6 +70,9 @@ we want to create a voice assistance that can understand the user and provides a
 #### Key milestones/checkpoints
 - Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not what would compel them to use it.(User Feedback)
 - Using our user feedback we will create a prototype to test how much our voice assistant understands a question.
+- Next we will focus on providing the correct answer to the user’s question.
+- Improve the response speed when a question is asked.
+
 #### How to measure our success
 - Based on the data from other voice assistants, we want our voice assistant to understand our user as close to 100% of the time. On average other voice assistants gave a correct answer 69.5% of the time. Our voice assistant should get close to that percentage in the next 5 years.
 #### What makes our product special
