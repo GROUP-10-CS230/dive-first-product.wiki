@@ -9,8 +9,6 @@
 Negative effects on the people we serve: our employees, our customers, and our community are taken into account by all members of our team for large decisions and small ones made at all levels within our organization.
 - Work-life balance
 Work and off-work/remote work Integration or healthy separation?
-
-
 -Respecting individualism
 Individuals deserve to live in an environment where they are treated with dignity and respect. We listen and act consistently regardless of the audience. Accepting responsibility and sharing praises can bring the full potential to each of us, in turn, presents directly to our business success. 
 - Diverse community
