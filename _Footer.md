@@ -4,6 +4,8 @@
 
 “Demographics of Mobile Device Ownership and Adoption in the United States.” Pew Research Center: Internet, Science & Tech. Pew Research Center, April 26, 2021. https://www.pewresearch.org/internet/fact-sheet/mobile.
 
+“Google Assistant - Investing in the Future  |  Google Developers.” Google. Google. Accessed      November 21, 2021. https://developers.google.com/assistant/assistant-investments. 
+
 Horwitz, Jeremy. “Google Assistant Wins Ai IQ Test; Siri Beats Alexa and Cortana.” VentureBeat. VentureBeat, July 25, 2018. https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/.
 
 Lamberterie, Charles de. “Alexa Next Stage.” Amazon. Peeters, 1990. https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund/next-stage.
