@@ -31,16 +31,16 @@ https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 
 #### Accelerator Funding
 - Google Voice AI Accelerator
-(cite)
+(Google's Voice AI Accelerator Launches 12 Startups)
 - Y Combinator
-(cite)
+(Y Combinator)
 
 #### Celebrity Endorsements
 - Lady Gaga
 - Morgan Freeman
 - Rebel Wilson 
 - James Earl Jones
-- Christiano Ronaldo
+- Cristiano Ronaldo
 - Either Venus or Serena Williams
 - Robert Downy Jr
 - Michelle Obama 
