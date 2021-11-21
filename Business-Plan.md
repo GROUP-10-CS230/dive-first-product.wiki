@@ -19,14 +19,21 @@ The motivation to improve today’s voice assistants stemmed from the unmet need
 ## External Opportunities
 
 #### Venture Capital Funding 
-- Google Assistant Funding
-- ACT Venture Partners
+- Google Assistant Funding 
+The Google Assistant Investments states their intention is, "to invest and work closely with early stage companies that are moving the voice and assistance ecosystem forward"(Google Assistant Investments 2021, par 1). Their investments seek applications from early stage companies, "that broaden the Assistant’s set of features, building new hardware devices for digital assistants, or focusing on a particular industry" (Google Assistant Investments 2021, par. 1).
+
 - Andreessen Horowitz 
+An industry leader in funding and backing early stage companies, their consumer tech investments have a stated interest in, "the next generation of video, audio, communication and social platforms, as well as apps that are fundamentally shaping the consumer experience in real estate and education"(Andreessen Horowitz 2021, par. 1).
+
+- Amazon Alexa Startups
+The Alexa Startups team offers tools for entrepreneurs to fuel voice technology innovation. Their Alexa Fund offers up to $200 million in venture capital (Alexa Startups 2021, par. 1). They also provide support, marketing, product insights, and other forms of backing in addition to their funding (Alexa Startups 2021, par. 7).
+https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 
 #### Accelerator Funding
-- Amazon Alexa Next Stage Accelerator
 - Google Voice AI Accelerator
+(cite)
 - Y Combinator
+(cite)
 
 #### Celebrity Endorsements
 - Lady Gaga
@@ -82,4 +89,12 @@ we want to create a voice assistance that can understand the user and provides q
 
 __*DIVE into the expressive voice system!*__
 
+
+References
+
+Alexa Startups. "The Alexa Fund." Amazon. 2021. Accessed November 21, 2021. https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund/next-stage.
+
+Andreessen Horowitz. "A16z Consumer Tech Investments." Andreessen Horowitz. 2021. Accessed November 21, 2021. https://a16z.com/consumer/.
+
+Google Assistant Investments. "Google Assistant - Investing in the Future  |  Google Developers." Google. August 25, 2021. Accessed November 21, 2021. https://developers.google.com/assistant/assistant-investments.
 
