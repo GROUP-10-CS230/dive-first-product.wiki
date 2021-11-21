@@ -36,8 +36,8 @@ https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 (Y Combinator)
 
 #### Celebrity Endorsements
-- Lady Gaga
-- Morgan Freeman
+- Lady Gaga - She once served as Polaroid's creative director and inventor for specialty line projects. She could contribute to expounding on our production creativity rather than just focusing on one thing. 
+- Morgan Freeman - Lent his voice to GPS driving app Waze. He is a candidate for our voice-assistance options.
 - Rebel Wilson 
 - James Earl Jones
 - Cristiano Ronaldo
