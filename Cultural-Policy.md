@@ -25,10 +25,20 @@ We are optimistic about the future, our mission, and the potential to improve ou
 - We take the risk in exploring new innovations and ideas. Creative notions that will propel the company forward. 
 - We see developed and maturing technologies, yet we don’t see them being deployed in ways people used them in the first generation
 
-Compare to:
-- Amazon Home systems
-- Siri
-- Google Home
+Compared to our major competitors:
+
+### Amazon Home systems
+
+- Is a large collection of amazon products tied to the Alexa Smart Home system.  Many products, of which tie into different functionalities, is something we wish to tap into in the future with DIVE’s Voice Assistant.  
+
+### Google Home
+
+- The smart home applications available from Google is a less product intensive Voice assistant with less third party applications available but shares much functionality with Amazon’s counterpart. (PCMAG 2021, par. 5)  When competing in the smart home application space we at DIVE would want to remain competitive with the accurate command systems developed by both Google/Amazon Home but not bloat our application with extensive questioning that is commonly found to this day when using voice assistants.
+
+### Siri
+
+- Siri being the groundbreaking onboard functional voice assistant available in all Apple Smartphone and tablet devices but is often unused in the day to day life for the average user. (Android Authority 2021, par. 3)  Siri is also colloquially known to get questions wrong, but Apple has been constantly at work on improving the applications accuracy as time goes on. (9to5Mac 2018, par. 1)  This is something we want to exemplify throughout our development and it’s marketing going forward.
+
 
 Ease of accessibility is the name of our game at DIVE, from both our target consumer to the family at home.  This accessibility can take the form of being financially attainable to ease of use, trimming down the complexity and rigidness of current generation voice assistants is an important aspect with every step we take.  We hope that when or if you invite DIVE products into your home that you and yours truly come to enjoy an even easier modern day lifestyle.
 
