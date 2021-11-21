@@ -9,6 +9,7 @@
 Horwitz, Jeremy. “Google Assistant Wins Ai IQ Test; Siri Beats Alexa and Cortana.” VentureBeat. VentureBeat, July 25, 2018. https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/.
 
 Lamberterie, Charles de. “Alexa Next Stage.” Amazon. Peeters, 1990. https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund/next-stage.
+
 Wiggers, Kyle. “Google's Voice AI Accelerator Launches 12 Startups.” VentureBeat. VentureBeat, February 22, 2021. https://venturebeat.com/2021/02/22/googles-voice-ai-accelerator-launches-12-startups/.
 
 Williams, Kimberlie. “4 Business Growth Strategies for Tech Companies.” Virginia Beach Marketing Agency. Accessed November 21, 2021. https://www.eternalworks.com/blog/4-growth-business-strategies-for-tech-companies.
