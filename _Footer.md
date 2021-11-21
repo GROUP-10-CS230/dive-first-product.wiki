@@ -18,6 +18,12 @@ Williams, Kimberlie. “4 Business Growth Strategies for Tech Companies.” Virg
 
 Said, Carolyn. “Oakland Wants in on Silicon Valley's Success - with Crucial Differences.” San Francisco Chronicle. William F Nagel, March 12, 2018. https://www.sfchronicle.com/business/article/Oakland-wants-in-on-Silicon-Valley-s-success-12739822.php. 
 
+Sharma, Adamya. “We Asked, You Told Us: Most of You Don't Use Voice Assistants on Your Phones.” Android Authority, April 12, 2021. https://www.androidauthority.com/voice-assistants-phone-poll-results-1216927/. 
+
+Mayo, Benjamin. “Siri Answered 78% of Questions Correctly in Latest Test, up from 66% a Year Ago.” 9to5Mac. Seth Weintraub, July 25, 2018. https://9to5mac.com/2018/07/25/siri-smarter/.  
+
+Greenwald, Will. “Amazon Echo vs. Google Nest: Which Smart Speaker Is Best?” PCMAG. Ziff Davis, June 17, 2021. https://www.pcmag.com/news/amazon-echo-vs-google-home-which-smart-speaker-is-best. 
+
 “Christine Tsai - CEO and Founding Partner @ 500 Startups - Crunchbase Person Profile.” Crunchbase. Accessed November 21, 2021. https://www.crunchbase.com/person/christine-tsai.
 
 “Craig Federighi.” Wikipedia. Wikimedia Foundation, November 18, 2021. https://en.wikipedia.org/wiki/Craig_Federighi.
