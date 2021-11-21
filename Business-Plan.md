@@ -52,16 +52,24 @@ https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 
 #### Jievy Lance 
 
+![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
+
 Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
 
 #### Bretton Raymond
-Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.
+
+![Bretton Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/bretton-profile.jpg)
+
+Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. Bretton found an interest in technology and began designing and developing websites for clients. He taught himself technical skills, design skills, and soft skills to produce these websites. Building websites html, css, javascript, php, and mySQL, he learned how the internet works along a toolset that included git, command line, and packages managers. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.  Bretton enjoys being engaged in work that intersects at a multidisciplinary junction of his skills and interests. 
+
 
 #### Kobe Gonzales
 
 Kobe Gonzales is a co-founder of Dive. He manages and helps teams develop the technology to improve Dive’s many important voice assistant devices.  These devices provide consumers with more natural responses from Dive’s voice assistant and are customizable to the customers' liking. Kobe has a background in computer science and mechanical engineering. He has worked on projects that incorporated C++, Python, Creo, and Solidworks.  Kobe is currently a computer science student at California State University East Bay.
 
 #### Alexander Mendoza
+
+![Alexander Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/amend.jpg)
 
 Alexander Mendoza is currently a student at California State University, East Bay.  He is adept in acknowledging and recognizing the necessary steps in order to complete tasks handed out to him and this is especially true when it comes to troubleshooting computers at a young age
 Alexander Mendoza is currently a student at California State University, East Bay.  He is adept in acknowledging and recognizing the necessary steps in order to complete tasks handed out to him and this is especially true when it comes to troubleshooting computers at a young age.
