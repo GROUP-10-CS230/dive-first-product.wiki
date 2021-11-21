@@ -89,12 +89,3 @@ we want to create a voice assistance that can understand the user and provides q
 
 __*DIVE into the expressive voice system!*__
 
-
-References
-
-Alexa Startups. "The Alexa Fund." Amazon. 2021. Accessed November 21, 2021. https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund/next-stage.
-
-Andreessen Horowitz. "A16z Consumer Tech Investments." Andreessen Horowitz. 2021. Accessed November 21, 2021. https://a16z.com/consumer/.
-
-Google Assistant Investments. "Google Assistant - Investing in the Future  |  Google Developers." Google. August 25, 2021. Accessed November 21, 2021. https://developers.google.com/assistant/assistant-investments.
-
