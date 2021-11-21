@@ -72,8 +72,31 @@ I had initially taught myself, using books and other available sources, how to p
 I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue maths on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
 
 ## Strategy 3-5 years
-Using the data from https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/,
+
+-Understanding the market demographics    
+According to a recent study from, 
+85% of U.S. adults own a smartphone (Pew Research Center 2021, par 2).
+
+-Location of startup     
+Oakland, CA. A profound place with a strong sense of diversity. A perfect place to start a company, due to labor costs being affordable and rents are cheaper. Oakland has a large population of young generations where the use of technology is fairly present. The city of Oakland has been seeking tech companies to make investments in their city. (San Francisco Chronicle 2018, par. 13).
+It would provide us close proximity to UC Berkeley and CSUEB to provide either interns or career opportunities. As well as different colleges from San Francisco where young talent can be found.
+
+-Value proposition    
+We want to provide a greater experience for the user’s interaction with our voice-assistance. Our service will ensure human ear-like interface to better understand the user no matter the tone, regional accent, or even slangs. For every interaction our technology gets, the more it improves. 
+
+-Discern competitors    
+Apple, Amazon and Google 
+
+-Long-term company goals    
+We’d like for the large companies that already have voice assistive technology to be able to utilize our technology to perfect the user and computer experience. This allows us to move into a larger user ecosystem. There are two approaches that we would like to pursue concurrently to gain widespread adoption of our new technology. First, we would build an API that could be leveraged by the existing software ecosystems utilizing voice assistants. The second long term goal we would pursue would be native adoption of our software into a large voice-assistive ecosystem through the acquisition of our company and the ability for our experts to continue their work as part of a larger team integrating the DIVE team’s software into the new larger software ecosystem.
+
+-Product Development    
+The goal of these changes is to provide better personalization, which will improve customer satisfaction, customer retention, and lure customers away from the competition.  Product Development is about using your customers’ unmet needs and wants as inspiration for new products or features. It’s often that if you observe your customers’ comments and complaints, or interview them, you will find your next great project.
+
+
+-Using the data from https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/,
 we want to create a voice assistance that can understand the user and provides quick and accurate responses.
+
 #### Key milestones/checkpoints
 - Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not what would compel them to use it.(User Feedback)
 - Using our user feedback we will create a prototype to test how much our voice assistant understands a question.
