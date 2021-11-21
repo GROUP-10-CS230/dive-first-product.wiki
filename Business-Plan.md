@@ -50,19 +50,6 @@ https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 
 ## Team
 
-#### Jievy Lance 
-
-![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
-
-Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
-
-#### Bretton Raymond
-
-![Bretton Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/bretton-profile.jpg)
-
-Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. Bretton found an interest in technology and began designing and developing websites for clients. He taught himself technical skills, design skills, and soft skills to produce these websites. Building websites html, css, javascript, php, and mySQL, he learned how the internet works along a toolset that included git, command line, and packages managers. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.  Bretton enjoys being engaged in work that intersects at a multidisciplinary junction of his skills and interests. 
-
-
 #### Kobe Gonzales
 
 Kobe Gonzales is a co-founder of Dive. He manages and helps teams develop the technology to improve Dive’s many important voice assistant devices.  These devices provide consumers with more natural responses from Dive’s voice assistant and are customizable to the customers' liking. Kobe has a background in computer science and mechanical engineering. He has worked on projects that incorporated C++, Python, Creo, and Solidworks.  Kobe is currently a computer science student at California State University East Bay.
@@ -78,6 +65,20 @@ Alexander Mendoza is currently a student at California State University, East Ba
 I had initially taught myself, using books and other available sources, how to program in HTML and this has made it possible for me to take an active role in web design going forward in my college years.
 
 I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue maths on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
+
+#### Jievy Lance 
+
+![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
+
+Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
+
+#### Bretton Raymond
+
+![Bretton Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/bretton-profile.jpg)
+
+Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. Bretton found an interest in technology and began designing and developing websites for clients. He taught himself technical skills, design skills, and soft skills to produce these websites. Building websites html, css, javascript, php, and mySQL, he learned how the internet works along a toolset that included git, command line, and packages managers. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.  Bretton enjoys being engaged in work that intersects at a multidisciplinary junction of his skills and interests. 
+
+
 
 ## Strategy 3-5 years
 
