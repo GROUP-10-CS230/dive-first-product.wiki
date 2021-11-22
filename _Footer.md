@@ -8,6 +8,8 @@ Bradley, Diana. "Polaroid Splits with Creative Director Lady Gaga." PR Week. Feb
 
 “Google Assistant - Investing in the Future  |  Google Developers.” Google. Google. Accessed      November 21, 2021. https://developers.google.com/assistant/assistant-investments. 
 
+Hardawar, Devindra. "HTC Spends $1B to Have Robert Downey Jr. Tell Us What 'HTC' Stands for (video)." VentureBeat. August 12, 2013. Accessed November 22, 2021. https://venturebeat.com/2013/08/12/htc-spends-1b-to-have-robert-downey-jr-tell-us-what-htc-stands-for-video/.
+
 Horwitz, Jeremy. “Google Assistant Wins Ai IQ Test; Siri Beats Alexa and Cortana.” VentureBeat. VentureBeat, July 25, 2018. https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/.
 
 Lamberterie, Charles de. “Alexa Next Stage.” Amazon. Peeters, 1990. https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund/next-stage.
