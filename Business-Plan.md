@@ -13,12 +13,14 @@
 ## Long-Term Vision Statement
 
 We see an unmet need in the voice-assistance technologies of today and endeavor to address them by leveraging the most capable and available technologies along with our human-centric design principles. Using modern data collection and storage, we aim to provide a better experience for our users by improving our voice assistance technology with this data. Daily tasks should be seamless when we call upon our voice assistants’ help. Our goal is to close the gap between our current technologies and this goal of seamless interaction. An authentic response system should provide useful and enjoyable feedback more akin to a conversation instead of issuing commands to a machine.
-The motivation to improve today’s voice assistants stemmed from the unmet need we saw when interviewing current users of today’s most available voice assistants. Users responded they found some combination of a clunky experience or limited use cases for the voice assistance. Our intention for the future of voice software will have both the development team and user base working in tandem to further improve the overall experience for everyone. Users of current voice-assistance technologies know what they want from their voice assistants, and despite the limited use cases found by some, the users still found deficiencies in their voice-assistants’ abilities. Using feedback from both the development team and the data collected through user interaction with the voice-assistant, our program’s decision-making process will be iterated upon for future queries by all users.
 
+
+The motivation to improve today’s voice assistants stemmed from the unmet need we saw when interviewing current users of today’s most available voice assistants. Users responded they found some combination of a clunky experience or limited use cases for the voice assistance. Our intention for the future of voice software will have both the development team and user base working in tandem to further improve the overall experience for everyone. Users of current voice-assistance technologies know what they want from their voice assistants, and despite the limited use cases found by some, the users still found deficiencies in their voice-assistants’ abilities. Using feedback from both the development team and the data collected through user interaction with the voice-assistant, our program’s decision-making process will be iterated upon for future queries by all users.
 
 ## External Opportunities
 
 #### Venture Capital Funding 
+
 - Google Assistant Funding 
 The Google Assistant Investments states their intention is, "to invest and work closely with early stage companies that are moving the voice and assistance ecosystem forward"(Google Assistant Investments 2021, par 1). Their investments seek applications from early stage companies, "that broaden the Assistant’s set of features, building new hardware devices for digital assistants, or focusing on a particular industry" (Google Assistant Investments 2021, par. 1).
 
@@ -32,19 +34,18 @@ The Alexa Startups team offers tools for entrepreneurs to fuel voice technology 
 - Google Voice AI Accelerator
 In February 2021, Google announced they would be starting their first cohort in its, "Google for Startups Accelerator: Voice AI, a 10-week program designed to pair startups with experts to help tackle product development, machine learning, and other technical challenges" (Wiggers 2021, par. 1). 
 - Y Combinator
-(Y Combinator)
+The alumni list of success stories from this accelerator should be well known to many. Their location in San Francisco makes it a great fit geographically if accepted into their program. As part of their program, opportunities are made available to founders to obtain funding and other support. Y Combinator does two rounds of funding annually where they make a large number of smaller investments of $125,000. Their accelerator is a 3-month program designed to help early-stage founders get the many types of support they need (Y Combinator, par. 1-2).
 
 #### Celebrity Endorsements
 
 A brand ambassador would be a strong ally to help promote our developed product. 
-- Lady Gaga - She once served as Polaroid's creative director and inventor for specialty line projects. She could contribute to expounding on our production creativity rather than just focusing on one thing. (citation)
+- Lady Gaga - She once served as Polaroid's creative director and inventor for specialty line projects. She could contribute to expounding on our production creativity. After the conclusion of her 4-years in the creative director position, Polaroid had only praise for her work when they parted ways stating they appreciated, "Lady Gaga’s ability to channel her unique vision into products that emphasize self-expression, originality, sharing, and artistry" (Bradley 2015, par. 5).
 - Morgan Freeman - Lent his voice to GPS driving app Waze. He is a candidate for our voice-assistance options. (citation)
 - Venus Willams or Serena Williams - International superstars that could bring our product to more users in globally under-served markets.
 - Robert Downy Jr
 - Michelle Obama 
 - Chris Tucker
 - Harrison Ford
-
 
 ## Team
 
@@ -79,8 +80,7 @@ Bretton is a student at Cal State East Bay pursuing a major in Computer Science.
 ## Strategy 3-5 years
 
 -Understanding the market demographics    
-According to a recent study from, 
-85% of U.S. adults own a smartphone (Pew Research Center 2021, par 2).
+According to a recent study from Pew Research, 85% of U.S. adults own a smartphone (Pew Research Center 2021, par 2).
 
 -Location of startup     
 Oakland, CA. A profound place with a strong sense of diversity. A perfect place to start a company, due to labor costs being affordable and rents are cheaper. Oakland has a large population of young generations where the use of technology is fairly present. The city of Oakland has been seeking tech companies to make investments in their city. (San Francisco Chronicle 2018, par. 13).
@@ -101,8 +101,7 @@ We’d like for the large companies that already have voice assistive technology
 The goal of these changes is to provide better personalization, which will improve customer satisfaction, customer retention, and lure customers away from the competition.  Product Development is about using your customers’ unmet needs and wants as inspiration for new products or features. It’s often that if you observe your customers’ comments and complaints, or interview them, you will find your next great project. (4 Business Growth Strategies for Tech Companies)
 
 
--Using the data from https://venturebeat.com/2018/07/25/google-assistant-wins-ai-iq-test-siri-beats-alexa-and-cortana/,
-we want to create a voice assistance that can understand the user and provides quick and accurate responses.
+-Using the data feedback from our users, we want to create a voice assistance that can understand the user and provides quick and accurate responses. In the published annual report in 2018 from Loup Ventures, a research-driven VC firm, found that Google's approach was measurably ahead of their competitors when using the voice assistant on a smartphone. Their methodology used 800 questions and measured two key factors: was the query understood and was the query correctly answered (Horwitz 2018, par. 1). These metrics are industry standard despite variance in the questions and we would measure the success of our product development in the same manner.
 
 #### Key milestones/checkpoints
 - Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not what would compel them to use it.(User Feedback)
