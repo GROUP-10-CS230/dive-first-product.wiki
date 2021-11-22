@@ -23,25 +23,23 @@ The motivation to improve today’s voice assistants stemmed from the unmet need
 The Google Assistant Investments states their intention is, "to invest and work closely with early stage companies that are moving the voice and assistance ecosystem forward"(Google Assistant Investments 2021, par 1). Their investments seek applications from early stage companies, "that broaden the Assistant’s set of features, building new hardware devices for digital assistants, or focusing on a particular industry" (Google Assistant Investments 2021, par. 1).
 
 - Andreessen Horowitz 
-An industry leader in funding and backing early stage companies, their consumer tech investments have a stated interest in, "the next generation of video, audio, communication and social platforms, as well as apps that are fundamentally shaping the consumer experience in real estate and education"(Andreessen Horowitz 2021, par. 1).
+An industry leader in funding and backing early stage companies, their consumer tech investments have a stated interest in backing, "the next generation of video, audio, communication and social platforms, as well as apps that are fundamentally shaping the consumer experience in real estate and education"(Andreessen Horowitz 2021, par. 1).
 
 - Amazon Alexa Startups
 The Alexa Startups team offers tools for entrepreneurs to fuel voice technology innovation. Their Alexa Fund offers up to $200 million in venture capital (Alexa Startups 2021, par. 1). They also provide support, marketing, product insights, and other forms of backing in addition to their funding (Alexa Startups 2021, par. 7).
-https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 
 #### Accelerator Funding
 - Google Voice AI Accelerator
-(Google's Voice AI Accelerator Launches 12 Startups)
+In February 2021, Google announced they would be starting their first cohort in its, "Google for Startups Accelerator: Voice AI, a 10-week program designed to pair startups with experts to help tackle product development, machine learning, and other technical challenges" (Wiggers 2021, par. 1). 
 - Y Combinator
 (Y Combinator)
 
 #### Celebrity Endorsements
-- Lady Gaga - She once served as Polaroid's creative director and inventor for specialty line projects. She could contribute to expounding on our production creativity rather than just focusing on one thing. 
-- Morgan Freeman - Lent his voice to GPS driving app Waze. He is a candidate for our voice-assistance options.
-- Rebel Wilson 
-- James Earl Jones
-- Cristiano Ronaldo
-- Either Venus or Serena Williams
+
+A brand ambassador would be a strong ally to help promote our developed product. 
+- Lady Gaga - She once served as Polaroid's creative director and inventor for specialty line projects. She could contribute to expounding on our production creativity rather than just focusing on one thing. (citation)
+- Morgan Freeman - Lent his voice to GPS driving app Waze. He is a candidate for our voice-assistance options. (citation)
+- Venus Willams or Serena Williams - International superstars that could bring our product to more users in globally under-served markets.
 - Robert Downy Jr
 - Michelle Obama 
 - Chris Tucker
@@ -53,6 +51,12 @@ https://developer.amazon.com/en-US/alexa/alexa-startups/alexa-fund
 #### Kobe Gonzales
 
 Kobe Gonzales is a co-founder of Dive. He manages and helps teams develop the technology to improve Dive’s many important voice assistant devices.  These devices provide consumers with more natural responses from Dive’s voice assistant and are customizable to the customers' liking. Kobe has a background in computer science and mechanical engineering. He has worked on projects that incorporated C++, Python, Creo, and Solidworks.  Kobe is currently a computer science student at California State University East Bay.
+
+#### Jievy Lance 
+
+![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
+
+Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
 
 #### Alexander Mendoza
 
@@ -66,19 +70,11 @@ I had initially taught myself, using books and other available sources, how to p
 
 I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue maths on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
 
-#### Jievy Lance 
-
-![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
-
-Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
-
 #### Bretton Raymond
 
 ![Bretton Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/bretton-profile.jpg)
 
-Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. Bretton found an interest in technology and began designing and developing websites for clients. He taught himself technical skills, design skills, and soft skills to produce these websites. Building websites html, css, javascript, php, and mySQL, he learned how the internet works along a toolset that included git, command line, and packages managers. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.  Bretton enjoys being engaged in work that intersects at a multidisciplinary junction of his skills and interests. 
-
-
+Bretton is a student at Cal State East Bay pursuing a major in Computer Science. He served in the Army after high school and was a Sergeant who worked in intelligence. He received his Associate of Arts degree with Honors for physics at Santa Fe College in Florida. Bretton found an interest in technology and began designing and developing websites for clients. He taught himself technical skills, design skills, and soft skills to produce these websites. Building websites with html, css, javascript, php, and mySQL, he learned how the internet works along with a toolset that included git, the command line, and packages managers. He has since worked in operations, most recently managing the daily operations and executing on short-term and mid-term organizational goals for third party logistics providers.  Bretton enjoys being engaged in work that intersects at a multidisciplinary junction of his skills and interests. 
 
 ## Strategy 3-5 years
 
@@ -94,7 +90,9 @@ It would provide us close proximity to UC Berkeley and CSUEB to provide either i
 We want to provide a greater experience for the user’s interaction with our voice-assistance. Our service will ensure human ear-like interface to better understand the user no matter the tone, regional accent, or even slangs. For every interaction our technology gets, the more it improves. 
 
 -Discern competitors    
-Apple, Amazon and Google 
+Apple, Amazon, and Google have all developed their own voice assistants native to their respective product ecosystems. These three companies are the largest players in the voice space While they are competitors, we also see a value-added proposition for them to utilize our technology to improve their own services' offerings. Amazon and Google also notably have teams that provide funding and other support to  startups.
+
+In the startup space, there are numerous competitors developing improved and novel voice assistive technologies. One standout is US-based company SoundHound whose voice AI platform uses a "speech to meaning" approach. This approach has improved their natural language model to handle more complex and human speech. SoundHound also has a public API that could be utilized in our own prototyping and experimentation (SoundHound 2021, par. 4).
 
 -Long-term company goals    
 We’d like for the large companies that already have voice assistive technology to be able to utilize our technology to perfect the user and computer experience. This allows us to move into a larger user ecosystem. There are two approaches that we would like to pursue concurrently to gain widespread adoption of our new technology. First, we would build an API that could be leveraged by the existing software ecosystems utilizing voice assistants. The second long term goal we would pursue would be native adoption of our software into a large voice-assistive ecosystem through the acquisition of our company and the ability for our experts to continue their work as part of a larger team integrating the DIVE team’s software into the new larger software ecosystem.
