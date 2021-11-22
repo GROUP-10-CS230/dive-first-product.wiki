@@ -39,3 +39,5 @@ Greenwald, Will. “Amazon Echo vs. Google Nest: Which Smart Speaker Is Best?”
 Y Combinator. "Y Combinator." Y Combinator. Accessed November 22, 2021. https://www.ycombinator.com/.
 
 SoundHound. "Technology for a Voice-enabled World: SoundHound Inc." Technology for a Voice-enabled World | SoundHound Inc. 2021. Accessed November 22, 2021. https://www.soundhound.com/.
+
+Sawers, Paul. “Morgan Freeman Now Narrates Your Navigation in Google's Waze.” VentureBeat. VentureBeat, February 22, 2016. https://venturebeat.com/2016/02/22/morgan-freeman-now-narrates-your-navigation-in-googles-waze-driving-app/. 
