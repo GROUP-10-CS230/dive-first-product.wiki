@@ -31,3 +31,7 @@ Greenwald, Will. “Amazon Echo vs. Google Nest: Which Smart Speaker Is Best?”
 “John Hanke - Crunchbase Person Profile.” Crunchbase. Accessed November 21, 2021. https://www.crunchbase.com/person/john-hanke.
 
 “Kiira Health - Crunchbase Company Profile & Funding.” Crunchbase. Accessed November 21, 2021. https://www.crunchbase.com/organization/kiira-health.
+
+Y Combinator. "Y Combinator." Y Combinator. Accessed November 22, 2021. https://www.ycombinator.com/.
+
+SoundHound. "Technology for a Voice-enabled World: SoundHound Inc." Technology for a Voice-enabled World | SoundHound Inc. 2021. Accessed November 22, 2021. https://www.soundhound.com/.
