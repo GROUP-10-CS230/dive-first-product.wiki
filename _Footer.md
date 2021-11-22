@@ -2,6 +2,8 @@
 
 “Amazon Alexa Now Let's You Make Samuel L. Jackson's Your Personal Assistant.” YouTube. Bloomberg, December 13, 2019. https://www.youtube.com/watch?v=2mFhMT0_-ew. 
 
+Bradley, Diana. "Polaroid Splits with Creative Director Lady Gaga." PR Week. February 13, 2015. Accessed November 22, 2021. https://www.prweek.com/article/1315548/polaroid-splits-creative-director-lady-gaga#:~:text=MINNETONKA, MN: Polaroid has parted,split to PRWeek via email.
+
 “Demographics of Mobile Device Ownership and Adoption in the United States.” Pew Research Center: Internet, Science & Tech. Pew Research Center, April 26, 2021. https://www.pewresearch.org/internet/fact-sheet/mobile.
 
 “Google Assistant - Investing in the Future  |  Google Developers.” Google. Google. Accessed      November 21, 2021. https://developers.google.com/assistant/assistant-investments. 
