@@ -47,7 +47,7 @@ She once served as Polaroid's creative director and inventor for specialty line 
 
 ##### Morgan Freeman
 
-Lent his voice to GPS driving app Waze. He is a candidate for our voice-assistance options. (citation)
+Lent his voice to GPS driving app Waze (Sawers 2016, par. 1). An iconic narrator with an instantly recognizable voice, Morgan Freeman would embody the humanistic traits we aim to build into our technology.
 
 ##### Venus Willams or Serena Williams
 
