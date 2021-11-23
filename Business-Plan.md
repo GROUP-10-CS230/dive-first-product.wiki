@@ -1,4 +1,4 @@
-# Business Plan
+
 
 ## Company name of fictitious company - DIVE
 
@@ -60,6 +60,8 @@ An internationally recognizable film star who has shown an eagerness to pursue e
 ## Team
 
 ### Kobe Gonzales
+
+
 
 Kobe Gonzales is a co-founder of Dive. He manages and helps teams develop the technology to improve Dive’s many important voice assistant devices.  These devices provide consumers with more natural responses from Dive’s voice assistant and are customizable to the customers' liking. Kobe has a background in computer science and mechanical engineering. He has worked on projects that incorporated C++, Python, Creo, and Solidworks.  Kobe is currently a computer science student at California State University East Bay.
 
