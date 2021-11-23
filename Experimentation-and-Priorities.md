@@ -40,7 +40,7 @@
 
 ## Priorities
 
-- Our highest priority is to have our voice assistant be able to understand the user and the question or command that is asked. Commonly used commands such as asking for directions should be one of the first commands that our voice assistant can understand and execute. 
+- Our highest priority is to have our voice assistant to be able to understand the user and the question or command that is asked. Commonly used commands such as asking for directions should be one of the first commands that our voice assistant can understand and execute. 
 
 - Parsing User Feedback is important!
 
