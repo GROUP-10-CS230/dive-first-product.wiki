@@ -25,7 +25,7 @@
 ## Experimentation
 - We will be using https://botsociety.io/ website to create our first prototype and within Botsociety we will be able to set up testing grounds and further development on DIVE's Voice Assistant AI.
 
-- First, we want to test the accuracy and response time of our voice assistant.  By asking potential customers what type of questions and commands they would frequently ask when using other voice assistant.  With the data received, we will create lists of frequently used questions and commands to gauge the accuracy, response times and the processing speed of simple requests.  Iterating this process, we can ask our voice assistant the same question multiple times to test how fast the response is for a certain question.(Horwitz, par 3-4) 
+- First, we want to test the accuracy and response time of our voice assistant.  By asking potential customers what type of questions and commands they would frequently ask when using other voice assistant.  With the data received, we will create lists of frequently used questions and commands to gauge the accuracy, response times and the processing speed of simple requests.  Iterating this process, we can ask our voice assistant the same question multiple times to test how fast the response is for a certain question.(Horwitz 2018, par 3-4) 
 
 - We want to test the ability of our voice assistant to understand people’s voices. Have people with different dialects and accents test how well our voice assistant can understand the user.  As inflection and pronunciation are different across many English-speaking communities across the globe, our bottom line would be an implementation that can account for these eventualities.
 
