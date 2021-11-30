@@ -59,31 +59,31 @@ An internationally recognizable film star who has shown an eagerness to pursue e
 
 ## Team
 
-### Kobe Gonzales
+### Kobe Gonzales, Technical Lead
 
 ![Kobe Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/Kobeprofilepic.JPG)
 
 Kobe Gonzales is a co-founder of Dive. He manages and helps teams develop the technology to improve Dive’s many important voice assistant devices.  These devices provide consumers with more natural responses from Dive’s voice assistant and are customizable to the customers' liking. Kobe has a background in computer science and mechanical engineering. He has worked on projects that incorporated C++, Python, Creo, and Solidworks.  Kobe is currently a computer science student at California State University East Bay.
 
-### Jievy Lance 
+### Jievy Lance, Marketing Strategist
 
 ![JV Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/JV.jpg)
 
 Jievy Lance is a Computer Science student at California State University East Bay, where he received honor rolls. From his varied work history, he has learned to utilize computer hardware and software problems. He also mastered troubleshooting automotive systems, and part assembly. He has then worked with Intuitive Surgical. His goal is to broaden his knowledge by implementing his skills and experiences.
 
-### Alexander Mendoza
+### Alexander Mendoza, Chief of Operations
 
 ![Alexander Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/amend.jpg)
 
 Alexander Mendoza is currently a student at California State University, East Bay.  He is adept in acknowledging and recognizing the necessary steps in order to complete tasks handed out to him and this is especially true when it comes to troubleshooting computers at a young age
 Alexander Mendoza is currently a student at California State University, East Bay.  He is adept in acknowledging and recognizing the necessary steps in order to complete tasks handed out to him and this is especially true when it comes to troubleshooting computers at a young age.
 
-“The study of computer sciences and engineering has always intrigued me. The decision to focus my studies in this field at  the undergraduate level stemmed from a high interest level and strong aptitude in this work done with modern technology.  This was reflected in the grades I received in the first few years in community college; achieving an A grade in mathematics and computer science classes which has inspired me further in my pursuit of the subject.
+“The study of computer sciences and engineering has always intrigued me. The decision to focus my studies in this field at the undergraduate level stemmed from a high interest level and strong aptitude in this work done with modern technology.  This was reflected in the grades I received in the first few years in community college; achieving an A grade in mathematics and computer science classes which has inspired me further in my pursuit of the subject.
 I had initially taught myself, using books and other available sources, how to program in HTML and this has made it possible for me to take an active role in web design going forward in my college years.
 
-I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue maths on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
+I have enjoyed both the academic and extracurricular activities. I feel that I possess the qualities required to continue studying Mathematics on to a higher level and combine it with modules that both interest me now and in areas which I hope to build on whilst at university.  I am confident that this enthusiasm will push me forward, enabling me to succeed in the challenges that university presents.”
 
-### Bretton Raymond
+### Bretton Raymond, Chief Executive Officer
 
 ![Bretton Profile Picture](https://github.com/GROUP-10-CS230/dive-first-product/blob/main/images/bretton-profile3.jpg)
 
@@ -105,7 +105,7 @@ We want to provide a greater experience for the user’s interaction with our vo
 
 ### Discern our competitors   
  
-Apple, Amazon, and Google have all developed their own voice assistants native to their respective product ecosystems. These three companies are the largest players in the voice space While they are competitors, we also see a value-added proposition for them to utilize our technology to improve their own services' offerings. Amazon and Google also notably have teams that provide funding and other support to  startups.
+Apple, Amazon, and Google have all developed their own voice assistant's native to their respective product ecosystems. These three companies are the largest players in the voice space While they are competitors, we also see a value-added proposition for them to utilize our technology to improve their own services' offerings. Amazon and Google also notably have teams that provide funding and other support to startups.
 
 In the startup space, there are numerous competitors developing improved and novel voice assistive technologies. One standout is US-based company SoundHound whose voice AI platform uses a "speech to meaning" approach. This approach has improved their natural language model to handle more complex and human speech. SoundHound also has a public API that could be utilized in our own prototyping and experimentation (SoundHound 2021, par. 4).
 
@@ -121,8 +121,8 @@ Using the data feedback from our users, we want to create a voice assistance tha
 
 ### Key milestones/checkpoints
 
-- Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not what would compel them to use it. This is our first major attempt to incorporate useful user feedback in an extended format.
-- Using our user feedback we will create a prototype to test how much our voice assistant understands a question.
+- Interview 50 people that are from different age groups and ask them what improvements they would want to see in voice assistance. See if they use voice assistants at all, and if not, what would compel them to use it. This is our first major attempt to incorporate useful user feedback in an extended format.
+- Using our user feedback, we will create a prototype to test how much our voice assistant understands a question.
 - Next we will focus on providing the correct answer to the user’s question.
 - Improve the response speed when a question is asked.
 
